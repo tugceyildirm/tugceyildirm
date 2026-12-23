@@ -2,7 +2,7 @@
 
 ### Computer Engineering Graduate | Backend Developer
 
-I focus on backend development, real-time systems, and AI-powered applications, with an interest in RAG architectures, vector search, and LLM integrations.
+Computer Engineering graduate focused on backend development, real-time systems, and AI-powered applications. Experienced in building REST APIs, collaborative applications, and RAG-based solutions using modern technologies.
 
 ---
 
@@ -24,7 +24,7 @@ An AI-powered legal education platform designed to help law students prepare for
 
 A full-stack collaborative shopping list application developed from scratch during my internship at ADL Kurumsal Hizmetler.
 
-Features include shared shopping lists, real-time collaboration, purchase and payment tracking, and price analysis.
+Features include shared shopping lists, real-time collaboration, purchase and payment tracking, price comparison, and shopping suggestions.
 
 `Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` `Socket.IO`
 
@@ -39,9 +39,10 @@ A layered-architecture web application for animal adoption listings, featuring s
 ## 🛠️ Technical Skills
 
 - **Programming Languages:** Java, C#, JavaScript, TypeScript
-- **Backend Development:** Node.js, Express.js, ASP.NET MVC, Socket.IO
+- **Backend Development:** Node.js, Express.js, ASP.NET MVC, REST APIs, Socket.IO
 - **Frontend Development:** React, Next.js
-- **Databases & ORM:** PostgreSQL, SQL Server, Supabase, Prisma, Entity Framework
+- **Databases:** PostgreSQL, SQL Server, Supabase
+- **ORM:** Prisma, Entity Framework
 - **Tools:** Git, GitHub
 
 ---
