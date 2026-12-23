@@ -1,39 +1,52 @@
-# Selam, ben Tuğçe! 👋
+# Hi, I'm Tuğçe! 👋
 
-### Computer Engineering Student
+### Computer Engineering Graduate | Backend Developer
 
-Backend sistemler, gerçek zamanlı veri akışı (WebSocket) ve Yapay Zeka (RAG & Embedding) entegrasyonu üzerine odaklanan, dürüst mühendislik yaklaşımını ve sürekli gelişimi ilke edinmiş bir bilgisayar mühendisliği öğrencisiyim.
-
----
-
-### 🛠️ Teknik Yetkinlikler
-
-**Languages & Frameworks:**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) 
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) 
-![React](https://img.shields.io/badge/React-20232a?style=flat&logo=react&logoColor=61DAFB)
-
-**Database, ORM & Tools:**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) 
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+I focus on backend development, real-time systems, and AI-powered applications, with an interest in RAG architectures, vector search, and LLM integrations.
 
 ---
 
-### 🏗️ Öne Çıkan Projeler & Odak Alanları
+## 🚀 Featured Projects
 
-* 🎓 **Bitirme Projesi (AI-Powered E-Learning Platform):** Büyük dil modelleri (LLM) ve RAG mimarisi kullanarak dökümanlar üzerinden anlamsal arama (semantic search) yapan, WebSocket (Socket.io) ile interaktif veri akışı sağlayan ve Express tabanlı mikroservis mimarisine sahip ölçeklenebilir bir eğitim platformu.
-* 🛒 **ShopBody:** ADL Kurumsal Hizmetler stajım kapsamında React ve Node.js mimarisiyle uçtan uca geliştirdiğim full-stack akıllı alışveriş listesi uygulaması.
-* ⚡ **Odaklandığım Mimariler:** Mikroservis Sistemleri, Olay Güdümlü Tasarım (Event-Driven), WebSocket (Real-time Data Streaming), RAG & Vector Databases.
+### 🦉 [BuboLex](https://github.com/tugceyildirm/BuboLex) — Graduation Project
+
+An AI-powered legal education platform designed to help law students prepare for the Legal Professions Entrance Examination (HMGS).
+
+**My Role: Backend & AI Development**
+- Developed an Express.js backend service for AI and real-time application workflows.
+- Implemented real-time communication using Socket.IO.
+- Integrated Gemini API and RAG-based document retrieval.
+- Worked on embedding-based search and AI data flows.
+
+`Node.js` `Express.js` `Socket.IO` `Gemini API` `Supabase` `Prisma`
+
+### 🛒 [ShopBody](https://github.com/tugceyildirm/ShopBody) — Internship Project
+
+A full-stack collaborative shopping list application developed from scratch during my internship at ADL Kurumsal Hizmetler.
+
+Features include shared shopping lists, real-time collaboration, purchase and payment tracking, and price analysis.
+
+`Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` `Socket.IO`
+
+### 🐾 [Animal Adoption Website](https://github.com/tugceyildirm/AnimalAdoptionWebSite)
+
+A layered-architecture web application for animal adoption listings, featuring separate user and administrator panels.
+
+`C#` `ASP.NET MVC 5` `Entity Framework 6` `SQL Server`
 
 ---
 
-### 📫 İletişim
+## 🛠️ Technical Skills
 
-* ✉️ [E-posta Gönder](mailto:tugce0yildirim@gmail.com)
-* 💼 [LinkedIn Profilim](https://linkedin.com/in/yildirim-tugce)
+- **Programming Languages:** Java, C#, JavaScript, TypeScript
+- **Backend Development:** Node.js, Express.js, ASP.NET MVC, Socket.IO
+- **Frontend Development:** React, Next.js
+- **Databases & ORM:** PostgreSQL, SQL Server, Supabase, Prisma, Entity Framework
+- **Tools:** Git, GitHub
+
+---
+
+## 📫 Connect With Me
+
+- **Email:** [tugce0yildirim@gmail.com](mailto:tugce0yildirim@gmail.com)
+- **LinkedIn:** [Tuğçe Yıldırım](https://linkedin.com/in/yildirim-tugce)
